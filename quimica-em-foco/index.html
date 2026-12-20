@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Química em Foco: guia de estudos de Química para todos os níveis, com conteúdos, trilhas de aprendizagem e exercícios interativos.">
+  <meta name="theme-color" content="#102b46">
+  <title>Química em Foco | Guia de Estudos</title>
+  <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Química em Foco - página inicial">
+        <span class="brand-mark">Q<span>+</span></span>
+        <span class="brand-name">Química <b>em Foco</b><small>GUIA DE ESTUDOS</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#trilhas" class="nav-link">Trilhas de estudo</a>
+        <a href="#conteudos" class="nav-link">Conteúdos</a>
+        <a href="#pratique" class="nav-link">Pratique</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+      </nav>
+      <a class="nav-cta" href="#trilhas">Começar a estudar <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> CIÊNCIA PARA TODOS OS NÍVEIS</div>
+          <h1>Descubra a Química.<br><em>Entenda o mundo.</em></h1>
+          <p class="hero-description">Um guia para organizar seus estudos, compreender conceitos e perceber a Química presente em tudo ao seu redor.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#trilhas">Explorar trilhas <span>→</span></a>
+            <a class="button button-ghost" href="#conteudos"><span class="play-icon">⌕</span> Buscar conteúdo</a>
+          </div>
+          <div class="hero-proof"><div class="avatar-stack"><span>Q</span><span>H</span><span>O</span></div><p><b>Aprenda no seu ritmo</b><small>Do primeiro contato à graduação</small></p></div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustração de um laboratório químico">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="molecule molecule-a">H₂</div><div class="molecule molecule-b">O₂</div><div class="molecule molecule-c">Na⁺</div>
+          <div class="glass-card">
+            <div class="glass-top"><span class="tiny-dot"></span><span class="tiny-dot"></span><span class="tiny-dot"></span><span class="glass-label">LABORATÓRIO DE IDEIAS</span></div>
+            <svg class="flask-art" viewBox="0 0 340 310" role="img" aria-label="Frasco de laboratório com líquido azul">
+              <defs><linearGradient id="liquid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#69d8d0"/><stop offset="1" stop-color="#2f8fc4"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".18"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".7"/><stop offset="1" stop-color="#ffffff" stop-opacity=".12"/></linearGradient></defs>
+              <path d="M132 34h76v18h-76z" fill="#d8e9f2"/><path d="M145 52v74L78 258q-8 19 15 19h146q23 0 15-19l-67-132V52z" fill="url(#glass)" stroke="#e8f5fb" stroke-width="5"/>
+              <path d="M113 197l-28 58q-6 12 10 12h150q16 0 10-12l-28-58z" fill="url(#liquid)" opacity=".95"/>
+              <path d="M115 194q55 17 110 0" fill="none" stroke="#b8fff2" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="139" cy="224" r="6" fill="#d5fff7" opacity=".8"/><circle cx="202" cy="242" r="4" fill="#d5fff7" opacity=".8"/><circle cx="177" cy="211" r="3" fill="#d5fff7" opacity=".8"/>
+              <path d="M146 68v48" stroke="#fff" stroke-width="5" opacity=".7" stroke-linecap="round"/>
+            </svg>
+            <div class="glass-footer"><span>EXPERIMENTE</span><b>Questione. Descubra.</b></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">⚛</span><span><b>Conhecimento</b><small>em movimento</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-check">✓</span><span><b>Seu progresso</b><small>no seu tempo</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>CONHECIMENTO QUE TRANSFORMA</span><div class="hero-line"></div><span>01 — 05</span></div>
+    </section>
+
+    <section class="quick-stats">
+      <div class="container stats-grid">
+        <div><strong>05</strong><span>grandes áreas</span></div>
+        <div><strong>+30</strong><span>assuntos para explorar</span></div>
+        <div><strong>03</strong><span>níveis de aprendizagem</span></div>
+        <div><strong>100%</strong><span>no seu ritmo</span></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="trilhas">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow eyebrow-dark">CAMINHOS DE APRENDIZAGEM</div><h2>Por onde você <em>quer começar?</em></h2></div>
+          <p>Escolha uma trilha de acordo com seu momento de aprendizagem. Você pode avançar, revisar ou explorar livremente.</p>
+        </div>
+        <div class="level-grid">
+          <article class="level-card level-basic"><div class="level-top"><span class="level-number">01</span><span class="level-tag">FUNDAMENTOS</span></div><div class="level-icon">◈</div><h3>Começando<br>do zero</h3><p>Construa uma base sólida: matéria, energia, átomos e transformações.</p><a href="#conteudos" data-filter-link="basico">Explorar fundamentos <span>↗</span></a></article>
+          <article class="level-card level-middle"><div class="level-top"><span class="level-number">02</span><span class="level-tag">APROFUNDAMENTO</span></div><div class="level-icon">⌬</div><h3>Consolidando<br>conhecimentos</h3><p>Avance em ligações, reações, cálculos e propriedades da matéria.</p><a href="#conteudos" data-filter-link="intermediario">Explorar conteúdos <span>↗</span></a></article>
+          <article class="level-card level-advanced"><div class="level-top"><span class="level-number">03</span><span class="level-tag">NÍVEL SUPERIOR</span></div><div class="level-icon">⚗</div><h3>Indo além<br>na Química</h3><p>Investigue modelos, mecanismos e aplicações em maior profundidade.</p><a href="#conteudos" data-filter-link="avancado">Aprofundar estudos <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="conteudos">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">BIBLIOTECA DE APRENDIZAGEM</div><h2>Explore os conteúdos <em>de Química.</em></h2></div>
+          <p>Pesquise um assunto ou filtre por área. Cada tema apresenta uma orientação inicial do que estudar.</p>
+        </div>
+        <div class="content-tools">
+          <label class="search-box"><span>⌕</span><input type="search" id="searchInput" placeholder="Busque por assunto, conceito ou palavra-chave..." aria-label="Buscar conteúdo"><kbd>/</kbd></label>
+          <div class="filter-row" role="group" aria-label="Filtrar conteúdos">
+            <button class="filter-chip selected" data-filter="todos">Todos</button>
+            <button class="filter-chip" data-filter="geral">Química Geral</button>
+            <button class="filter-chip" data-filter="inorganica">Inorgânica</button>
+            <button class="filter-chip" data-filter="organica">Orgânica</button>
+            <button class="filter-chip" data-filter="fisico">Físico-Química</button>
+            <button class="filter-chip" data-filter="ambiental">Ambiental</button>
+          </div>
+        </div>
+        <div class="topic-grid" id="topicGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Nenhum conteúdo encontrado</h3><p>Tente outro termo ou remova os filtros.</p></div>
+        <div class="center-action"><button class="button button-outline" id="showMoreBtn">Ver todos os conteúdos <span>↓</span></button></div>
+      </div>
+    </section>
+
+    <section class="study-banner">
+      <div class="container banner-inner"><div><div class="eyebrow">UM PASSO DE CADA VEZ</div><h2>Aprender Química é uma<br><em>experiência contínua.</em></h2><p>Marque os assuntos que já estudou e acompanhe sua evolução.</p><a class="button button-light" href="#progresso">Acompanhar meu progresso <span>→</span></a></div><div class="banner-symbol">⚛<span>+</span></div></div>
+    </section>
+
+    <section class="section section-light practice-section" id="pratique">
+      <div class="container practice-grid">
+        <div><div class="eyebrow eyebrow-dark">APRENDA FAZENDO</div><h2>Teste o que você <em>já sabe.</em></h2><p class="practice-intro">Responda a uma questão rápida e receba um retorno imediato. Errar também faz parte do processo de aprendizagem.</p><div class="practice-meta"><span>✦ Questões de revisão</span><span>◷ Resposta imediata</span></div></div>
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-top"><span>DESAFIO RÁPIDO</span><span id="questionCount">QUESTÃO 01</span></div>
+          <div class="quiz-progress"><span id="quizProgress"></span></div>
+          <h3 id="questionText">Qual partícula apresenta carga elétrica negativa?</h3>
+          <div class="answer-list" id="answerList"></div>
+          <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+          <button class="button button-primary quiz-next" id="nextQuestion" disabled>Próxima questão <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section progress-section" id="progresso">
+      <div class="container progress-grid">
+        <div><div class="eyebrow">SUA JORNADA</div><h2>Seu aprendizado,<br><em>seu progresso.</em></h2><p>Registre os temas que você já estudou. Seu acompanhamento fica salvo neste navegador.</p><a class="text-link" href="#conteudos">Escolher conteúdos <span>↗</span></a></div>
+        <div class="progress-card"><div class="progress-card-head"><div><span class="progress-label">MEU PROGRESSO</span><h3 id="progressCount">0 de 0 assuntos</h3></div><div class="progress-percent" id="progressPercent">0%</div></div><div class="progress-track"><span id="progressBar"></span></div><p id="progressMessage">Comece escolhendo um conteúdo para estudar.</p><div class="progress-legend"><span><i class="legend-dot done"></i>Estudados</span><span><i class="legend-dot todo"></i>Pendentes</span></div></div>
+      </div>
+    </section>
+
+    <section class="section section-light about-section" id="sobre">
+      <div class="container about-grid"><div class="about-mark">Q<span>+</span></div><div><div class="eyebrow eyebrow-dark">SOBRE O PROJETO</div><h2>Química mais próxima<br><em>de quem aprende.</em></h2><p>O Química em Foco é um projeto educacional independente que busca reunir orientações de estudo, conceitos fundamentais e atividades de revisão em um ambiente simples e acessível.</p><p>O conteúdo é introdutório e deve ser complementado por livros, aulas, materiais didáticos e fontes científicas confiáveis.</p><a class="text-link" href="#inicio">Voltar ao início ↑</a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand brand-footer" href="#inicio"><span class="brand-mark">Q<span>+</span></span><span class="brand-name">Química <b>em Foco</b><small>GUIA DE ESTUDOS</small></span></a><p>Curiosidade é o primeiro passo para descobrir.</p><div class="footer-links"><a href="#trilhas">Trilhas</a><a href="#conteudos">Conteúdos</a><a href="#pratique">Pratique</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Química em Foco. Projeto educacional.</span><span>Feito para aprender, explorar e compartilhar.</span></div>
+  </footer>
+
+  <dialog class="topic-dialog" id="topicDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Fechar">×</button>
+    <div class="dialog-category" id="dialogCategory"></div><h2 id="dialogTitle"></h2><p class="dialog-description" id="dialogDescription"></p>
+    <div class="dialog-block"><h3>O que estudar?</h3><ul id="dialogTopics"></ul></div>
+    <div class="dialog-block"><h3>Para avançar</h3><p id="dialogTip"></p></div>
+    <button class="button button-primary" id="markStudiedBtn">Marcar como estudado ✓</button>
+  </dialog>
+</body>
+</html>
